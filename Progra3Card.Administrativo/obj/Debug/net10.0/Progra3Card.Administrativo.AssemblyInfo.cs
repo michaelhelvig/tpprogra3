@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Progra3Card.Administrativo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4df92ae8fedadcca550eaa115873fe742dc6ddac")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f579863a10fbd74dc828ea4a6c63b7debb28848b")]
 [assembly: System.Reflection.AssemblyProductAttribute("Progra3Card.Administrativo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Progra3Card.Administrativo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
