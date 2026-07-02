@@ -34,3 +34,4 @@ C:\MAMP\htdocs\TP\Progra3Card.Administrativo\obj\Debug\net10.0\refint\Progra3Car
 C:\MAMP\htdocs\TP\Progra3Card.Administrativo\obj\Debug\net10.0\Progra3Card.Administrativo.pdb
 C:\MAMP\htdocs\TP\Progra3Card.Administrativo\obj\Debug\net10.0\Progra3Card.Administrativo.genruntimeconfig.cache
 C:\MAMP\htdocs\TP\Progra3Card.Administrativo\obj\Debug\net10.0\ref\Progra3Card.Administrativo.dll
+C:\MAMP\htdocs\TP\Progra3Card.Administrativo\obj\Debug\net10.0\Progra3Card.Administrativo.sourcelink.json

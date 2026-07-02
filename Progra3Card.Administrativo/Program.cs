@@ -85,7 +85,7 @@ namespace Progra3Card.Administrativo
             int numCuenta = Convert.ToInt32(Console.ReadLine());
 
             Console.ForegroundColor = ConsoleColor.Red;
-            Console.WriteLine("\n⚠️ ADVERTENCIA: Se eliminará la tarjeta, sus liquidaciones y los datos de acceso web vinculados.");
+            Console.WriteLine("\nADVERTENCIA: Se eliminará la tarjeta, sus liquidaciones y los datos de acceso web vinculados.");
             Console.ResetColor();
             Console.Write("¿Está seguro de continuar? (S/N): ");
             
